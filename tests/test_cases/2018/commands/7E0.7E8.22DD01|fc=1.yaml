@@ -7,6 +7,9 @@ test_cases:
     EDGE_ODO: 193625
   response: 7E80662DD0102F459
 - expected_values:
+    EDGE_ODO: 198284
+  response: 7E80662DD0103068C
+- expected_values:
     EDGE_ODO: 200460
   response: 7E80662DD01030F0C
 - expected_values:
