@@ -1,0 +1,11 @@
+command_id: 7E0.220353
+test_cases:
+- expected_values:
+    EDGE_BARO: 13.30572
+  response: 7E805620353016F
+- expected_values:
+    EDGE_BARO: 13.34198
+  response: '7E8056203530170'
+- expected_values:
+    EDGE_BARO: 13.55951
+  response: '7E8056203530176'

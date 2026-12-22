@@ -1,0 +1,14 @@
+command_id: 7E0.22038F
+test_cases:
+- expected_values:
+    EDGE_ECT: 67.48438
+  response: 7E80562038F10DF
+- expected_values:
+    EDGE_ECT: 75.73438
+  response: 7E80562038F12EF
+- expected_values:
+    EDGE_ECT: 80
+  response: 7E80562038F1400
+- expected_values:
+    EDGE_ECT: 98.76562
+  response: 7E80562038F18B1

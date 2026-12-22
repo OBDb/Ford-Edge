@@ -1,0 +1,23 @@
+command_id: 7E0.220307
+test_cases:
+- expected_values:
+    EDGE_LPFP_DUTY: 37.78687
+  response: 7E805620307305E
+- expected_values:
+    EDGE_LPFP_DUTY: 37.89978
+  response: '7E8056203073083'
+- expected_values:
+    EDGE_LPFP_DUTY: 38.06763
+  response: 7E80562030730BA
+- expected_values:
+    EDGE_LPFP_DUTY: 38.08899
+  response: 7E80562030730C1
+- expected_values:
+    EDGE_LPFP_DUTY: 38.39416
+  response: '7E8056203073125'
+- expected_values:
+    EDGE_LPFP_DUTY: 41.82129
+  response: '7E8056203073588'
+- expected_values:
+    EDGE_LPFP_DUTY: 41.97083
+  response: 7E80562030735B9

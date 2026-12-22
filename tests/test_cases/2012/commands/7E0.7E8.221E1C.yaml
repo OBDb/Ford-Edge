@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221E1C
+test_cases:
+- expected_values:
+    EDGE_TOT: 41.1875
+  response: 7E805621E1C0293
+- expected_values:
+    EDGE_TOT: 48.1875
+  response: 7E805621E1C0303
+- expected_values:
+    EDGE_TOT: 78.5625
+  response: 7E805621E1C04E9
+- expected_values:
+    EDGE_TOT: 90.25
+  response: 7E805621E1C05A4

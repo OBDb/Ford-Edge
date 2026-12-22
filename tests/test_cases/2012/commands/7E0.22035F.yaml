@@ -1,0 +1,17 @@
+command_id: 7E0.22035F
+test_cases:
+- expected_values:
+    EDGE_RO2_V: 0.09668
+  response: 7E80562035F0063
+- expected_values:
+    EDGE_RO2_V: 0.10449
+  response: 7E80562035F006B
+- expected_values:
+    EDGE_RO2_V: 0.4668
+  response: 7E80562035F01DE
+- expected_values:
+    EDGE_RO2_V: 0.78711
+  response: 7E80562035F0326
+- expected_values:
+    EDGE_RO2_V: 0.79395
+  response: 7E80562035F032D
