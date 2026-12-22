@@ -4,5 +4,5 @@ test_cases:
     EDGE_ODO: 821094
   response: 7E80662DD010C8766
 - expected_values:
-    EDGE_ODO: 821112
-  response: 7E80662DD010C8778
+    EDGE_ODO: 821121
+  response: 7E80662DD010C8781

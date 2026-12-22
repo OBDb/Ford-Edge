@@ -4,11 +4,11 @@ test_cases:
     EDGE_ECT: 67.48438
   response: 7E80562038F10DF
 - expected_values:
-    EDGE_ECT: 75.73438
-  response: 7E80562038F12EF
-- expected_values:
     EDGE_ECT: 80
   response: 7E80562038F1400
 - expected_values:
-    EDGE_ECT: 98.76562
-  response: 7E80562038F18B1
+    EDGE_ECT: 83.82812
+  response: 7E80562038F14F5
+- expected_values:
+    EDGE_ECT: 96.9375
+  response: 7E80562038F183C

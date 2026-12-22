@@ -16,6 +16,12 @@ test_cases:
     EDGE_LPFP_DUTY: 38.39416
   response: '7E8056203073125'
 - expected_values:
+    EDGE_LPFP_DUTY: 38.58337
+  response: '7E8056203073163'
+- expected_values:
+    EDGE_LPFP_DUTY: 38.6261
+  response: '7E8056203073171'
+- expected_values:
     EDGE_LPFP_DUTY: 41.82129
   response: '7E8056203073588'
 - expected_values:

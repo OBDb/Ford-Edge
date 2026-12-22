@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     EDGE_ETC_TRIM_LEARNED: 0.06836
   response: '7E8056203380023'
+- expected_values:
+    EDGE_ETC_TRIM_LEARNED: 0.08398
+  response: 7E805620338002B
+- expected_values:
+    EDGE_ETC_TRIM_LEARNED: 0.10742
+  response: '7E8056203380037'

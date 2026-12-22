@@ -4,26 +4,5 @@ test_cases:
     EDGE_TP_RLO: 31.9
   response: 72E05622816027E
 - expected_values:
-    EDGE_TP_RLO: 32.15
-  response: '72E056228160283'
-- expected_values:
-    EDGE_TP_RLO: 32.4
-  response: '72E056228160288'
-- expected_values:
-    EDGE_TP_RLO: 32.55
-  response: 72E05622816028B
-- expected_values:
-    EDGE_TP_RLO: 32.65
-  response: 72E05622816028D
-- expected_values:
-    EDGE_TP_RLO: 32.9
-  response: '72E056228160292'
-- expected_values:
-    EDGE_TP_RLO: 33.25
-  response: '72E056228160299'
-- expected_values:
-    EDGE_TP_RLO: 33.5
-  response: 72E05622816029E
-- expected_values:
     EDGE_TP_RLO: 33.75
   response: 72E0562281602A3
