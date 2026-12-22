@@ -1,0 +1,20 @@
+command_id: 7E0.220393
+test_cases:
+- expected_values:
+    EDGE_AC_P: 129.37367
+  response: 7E80562039301BE
+- expected_values:
+    EDGE_AC_P: 133.43473
+  response: 7E80562039301CC
+- expected_values:
+    EDGE_AC_P: 142.42707
+  response: 7E80562039301EB
+- expected_values:
+    EDGE_AC_P: 166.50333
+  response: 7E805620393023E
+- expected_values:
+    EDGE_AC_P: 176.94605
+  response: '7E8056203930262'
+- expected_values:
+    EDGE_AC_P: 201.60247
+  response: 7E80562039302B7

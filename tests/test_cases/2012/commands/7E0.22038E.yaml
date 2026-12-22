@@ -1,0 +1,14 @@
+command_id: 7E0.22038E
+test_cases:
+- expected_values:
+    EDGE_EVAP_V: 2.332
+  response: 7E80562038E091C
+- expected_values:
+    EDGE_EVAP_V: 2.382
+  response: 7E80562038E094E
+- expected_values:
+    EDGE_EVAP_V: 2.397
+  response: 7E80562038E095D
+- expected_values:
+    EDGE_EVAP_V: 2.437
+  response: 7E80562038E0985
