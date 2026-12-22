@@ -1,8 +1,11 @@
 command_id: 7E0.7E8.22F42F
 test_cases:
 - expected_values:
-    EDGE_FLI: 49.41176
-  response: 7E80462F42F7E
+    EDGE_FLI: 45.4902
+  response: 7E80462F42F74
+- expected_values:
+    EDGE_FLI: 49.01961
+  response: 7E80462F42F7D
 - expected_values:
     EDGE_FLI: 59.60784
   response: 7E80462F42F98

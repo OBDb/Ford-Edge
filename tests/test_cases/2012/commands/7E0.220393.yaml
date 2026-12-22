@@ -10,6 +10,12 @@ test_cases:
     EDGE_AC_P: 142.42707
   response: 7E80562039301EB
 - expected_values:
+    EDGE_AC_P: 152.57971
+  response: 7E805620393020E
+- expected_values:
+    EDGE_AC_P: 160.12167
+  response: '7E8056203930228'
+- expected_values:
     EDGE_AC_P: 166.50333
   response: 7E805620393023E
 - expected_values:
